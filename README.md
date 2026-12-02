@@ -2,8 +2,6 @@
 
 ## Architecture
 
-[![Architecture Check](https://github.com/saitejakavuru/ai-architecture-nextwork/actions/workflows/architecture.yml/badge.svg)](https://github.com/saitejakavuru/ai-architecture-nextwork/actions/workflows/architecture.yml)
-
 ```mermaid
 %%{init: {"c4": {"c4ShapeMargin": 110, "c4ShapeInRow": 3}}}%%
 C4Container
@@ -28,3 +26,4 @@ C4Container
     UpdateRelStyle(orchestrator, model_provider, $offsetX="-45", $offsetY="-10")
     UpdateRelStyle(model_provider, genai, $offsetX="10")
 ```
+[![Architecture Check](https://github.com/saitejakavuru/ai-architecture-nextwork/actions/workflows/architecture.yml/badge.svg)](https://github.com/saitejakavuru/ai-architecture-nextwork/actions/workflows/architecture.yml)
